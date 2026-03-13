@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="bot-info">
+                <div class="bot-avatar">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div>
+                    <h2>Nova Bot</h2>
+                    <span class="status">Online</span>
+                </div>
+            </div>
+            <button id="clear-chat" title="Clear Chat" class="header-btn">
+                <i class="fa-solid fa-trash-can"></i>
+            </button>
+        </header>
+
+        <div class="chat-messages" id="chat-messages">
+            <!-- Messages will be inserted here dynamically -->
+            <div class="message bot-message">
+                <div class="message-content">
+                    <p>Hello! I'm Nova, your interactive chatbot. I can answer simple questions, tell jokes, or just chat with you. How can I help you today?</p>
+                </div>
+                <span class="message-time">Just now</span>
+            </div>
+        </div>
+
+        <div class="chat-input-container">
+            <form id="chat-form">
+                <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off" required>
+                <button type="submit" id="send-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
